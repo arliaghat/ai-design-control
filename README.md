@@ -1,10 +1,13 @@
-# AI Design Control · 0.1.0
+# AI Design Control · 0.1.1
 
 Portable, opt-in software design workflow for Product Owners. English instructions, independently selectable conversation and deliverable languages. No automatic installation. Use a compatible agent with access to this directory. Explicitly invoke $ai-design-control or ask it to follow SKILL.md and its relative links.
 
-Example: “Start Feasibility for a local note editor. Speak Persian, draft in English. Ask for my intended use and original feedback. Stop for my review.”
+Example: “Start Feasibility for a local note editor. Speak Persian, draft in English. First ask where to keep product records, then collect intended use and original feedback. Stop for my review.”
 
 Start a separate product workspace. Keep approved project documents there. Never include private data in a public repository. If the agent cannot browse, read files or run commands, record gaps and do not claim those actions.
+
+## Project Initialization
+Follow [initialization](references/project-initialization.md) before intake or resume. Select an existing product repository, request a new one with explicit visibility, or use local Git. Review the branch and separate read/write checks. Save the [configuration template](templates/project.yaml) as `.ai-design-control/project.yaml` in the product repository. No write permission means draft-only work after the destination is confirmed. No destination means informal discussion only.
 
 ## Scope
 Feasibility → DR-01 and PO approval → Design → DR-02 and PO approval → stop.
