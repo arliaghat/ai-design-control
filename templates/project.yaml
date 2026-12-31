@@ -1,0 +1,20 @@
+# Copy to .ai-design-control/project.yaml in the confirmed PRODUCT repository.
+# Replace nulls with verified values. Keep unconfirmed lifecycle fields null.
+project:
+  name: null
+  product_owner: null  # public-safe role or alias
+  type: null  # new or existing product
+repository:
+  provider: null  # github, local, or another confirmed provider
+  name: null  # owner/repo or a portable local repository label
+  branch: null
+  visibility: null  # public, private, internal or local
+design_control:
+  skill_version: "0.1.1"
+  documentation_path: "docs/design-control/"
+  conversation_language: null
+  documentation_language: null
+lifecycle:
+  current_phase: null
+  last_approved_gate: null
+  approval_reference: null
