@@ -1,0 +1,63 @@
+{
+  "phase": 2,
+  "records": [
+    {
+      "id": "VOC-001",
+      "text": "Keep my saved notes when the app stops."
+    },
+    {
+      "id": "UN-001",
+      "text": "Recover saved notes without loss.",
+      "sources": [
+        "VOC-001"
+      ],
+      "scope": "included"
+    },
+    {
+      "id": "R-001",
+      "text": "An interruption can discard saved work."
+    },
+    {
+      "id": "RCM-001",
+      "text": "Persist before confirming save.",
+      "risks": [
+        "R-001"
+      ],
+      "rationale": "A confirmation creates an expectation of recovery.",
+      "target": "SR-001"
+    },
+    {
+      "id": "SR-001",
+      "text": "Restore every confirmed note on reopening after an interruption.",
+      "sources": [
+        "UN-001",
+        "RCM-001"
+      ],
+      "units": [
+        "SW-001"
+      ]
+    },
+    {
+      "id": "AC-001",
+      "sr": "SR-001",
+      "text": "On reopening after interruption each confirmed note appears exactly once with its last confirmed text.",
+      "rationale": "Missing or duplicated entries change the user's record."
+    },
+    {
+      "id": "SW-001",
+      "text": "Note storage and restoration"
+    },
+    {
+      "id": "CQA-001",
+      "text": "Integrity of saved notes",
+      "class": "Major",
+      "requirements": [
+        "SR-001"
+      ],
+      "risks": [
+        "R-001"
+      ],
+      "rationale": "Lost notes require substantial rework."
+    }
+  ]
+}
