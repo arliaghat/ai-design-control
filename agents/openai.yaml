@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Design Control"
+  short_description: "Review software feasibility and design with owner approval"
+  default_prompt: "Use $ai-design-control to start a feasibility review for my software project."
+
+policy:
+  allow_implicit_invocation: false
