@@ -1,0 +1,45 @@
+AIR-001:
+  risk: Context loss
+  suggested_control: Read approved baselines before changes
+AIR-002:
+  risk: Requirement drift
+  suggested_control: Trace scope to approved needs
+AIR-003:
+  risk: Uncontrolled changes
+  suggested_control: Review change requests and impacts
+AIR-004:
+  risk: Regression
+  suggested_control: Retain regression evidence
+AIR-005:
+  risk: Architectural drift
+  suggested_control: Compare with SADD
+AIR-006:
+  risk: Hallucinated dependencies
+  suggested_control: Check source and compatibility
+AIR-007:
+  risk: False completion
+  suggested_control: Require execution evidence
+AIR-008:
+  risk: Test manipulation
+  suggested_control: Protect approved criteria and tests
+AIR-009:
+  risk: Documentation drift
+  suggested_control: Compare implementation and records
+AIR-010:
+  risk: Excessive complexity
+  suggested_control: Challenge additional paths and temporary fixes
+AIR-011:
+  risk: Model transition
+  suggested_control: Maintain handoff and decision records
+AIR-012:
+  risk: Unapproved scope expansion
+  suggested_control: Seek PO decision
+AIR-013:
+  risk: Sensitive data exposure
+  suggested_control: Limit AI inputs and logs
+AIR-014:
+  risk: Destructive operations
+  suggested_control: Restrict permissions and preserve recovery
+AIR-015:
+  risk: Repeated failed fixes
+  suggested_control: Reassess root cause before more changes
