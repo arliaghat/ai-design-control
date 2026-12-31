@@ -1,4 +1,5 @@
 # Phase 1 · Feasibility
+Before Activity 1 require Ready per [Project Initialization](project-initialization.md). Ask for a missing product repository first. Keep informal discussion separate from formal intake.
 Use [Design Input](../templates/design-input.md) as the single primary deliverable. Build it iteratively.
 
 1. Ask for Intended Use and Voice of Customer (VoC). Preserve original words, speaker role and provenance, redacting sensitive details in shared copies. Distinguish customer, actual user, PO opinion and AI assumptions. Extract purpose, users, environment, outcomes, scope and exclusions.

@@ -1,4 +1,5 @@
 # Controlled project records
+Track .ai-design-control/project.yaml from [Project Initialization](project-initialization.md) onward in the product repository. Check the target, branch and actual approval records on resume. The configuration is an index, never approval evidence.
 Apply risk management, traceability, change control, configuration management, document control, design review and PO approval throughout the supported phases. Future phases need their own reviews when implemented.
 
 Use docs/design-control/ by default. Keep design-input.md from Gate 1 and srs.md, sadd.md, scmp.md, rmf.md and applicable prototype outputs from Gate 2. Retain the canonical trace.json and reviews/DR-01.md and reviews/DR-02.md. Adapt paths to an existing project explicitly. Keep diagram sources and supporting artifacts under version control. Preserve the approved revision while drafting changes separately.
